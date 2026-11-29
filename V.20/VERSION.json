@@ -1,0 +1,10 @@
+{
+  "version": "V.20",
+  "name": "Tela inteira",
+  "base": "V.19",
+  "baseCommit": "275b1e18359334a5870c1e54b3e7e5a51de57e47",
+  "channel": "production",
+  "limitPerPlayer": 12,
+  "mapCount": 15,
+  "url": "https://ducksnrobots.pages.dev/"
+}
