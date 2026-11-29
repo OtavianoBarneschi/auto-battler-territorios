@@ -1,0 +1,9 @@
+{
+  "version": "V.16",
+  "name": "Cartas em quadrinhos",
+  "base": "V.15",
+  "baseCommit": "4ac4372c51d261c5f8451c0bba36c112a213312a",
+  "channel": "production",
+  "limitPerPlayer": 12,
+  "url": "https://ducksnrobots.pages.dev/"
+}
