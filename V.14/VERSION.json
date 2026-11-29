@@ -1,0 +1,9 @@
+{
+  "version": "V.14",
+  "name": "Oficina e evolução",
+  "base": "V.13",
+  "baseCommit": "1c1d22be6bd2cbf1a3e72e2d65afa811ce30902f",
+  "channel": "preview",
+  "limitPerPlayer": 12,
+  "previewUrl": "https://v14.ducksnrobots.pages.dev/"
+}
