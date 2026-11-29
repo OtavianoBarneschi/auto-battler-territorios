@@ -1,0 +1,10 @@
+{
+  "version": "V.19",
+  "name": "Rotação de mapas",
+  "base": "V.18",
+  "baseCommit": "3c2c0fe40f5b5b93baf847c92dde2ede284a75c0",
+  "channel": "production",
+  "limitPerPlayer": 12,
+  "mapCount": 15,
+  "url": "https://ducksnrobots.pages.dev/"
+}
