@@ -1,0 +1,9 @@
+{
+  "version": "V.17",
+  "name": "Baralho visível na oficina",
+  "base": "V.16",
+  "baseCommit": "090f2c06946d015c8aa1c113708d8bee1b12b893",
+  "channel": "production",
+  "limitPerPlayer": 12,
+  "url": "https://ducksnrobots.pages.dev/"
+}
