@@ -1,0 +1,10 @@
+{
+  "version": "V.13",
+  "name": "Azul e Vermelho",
+  "base": "V.12",
+  "baseCommit": "59c38cf",
+  "channel": "preview",
+  "limitPerPlayer": 12,
+  "areas": ["A", "V", "AV"],
+  "previewUrl": "https://v13.ducksnrobots.pages.dev/"
+}
