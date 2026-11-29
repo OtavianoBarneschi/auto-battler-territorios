@@ -1,0 +1,24 @@
+name: Validate Ducks N Robots V.15
+
+on:
+  push:
+    branches: [main, codex/v15-baralho-feedback]
+    paths: ['V.15/**', 'V.12/data/cards.json', 'V.12/assets/**', '.github/workflows/validate-v15.yml']
+  workflow_dispatch:
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    defaults:
+      run:
+        working-directory: V.15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: node --check src/main.mjs
+      - run: npm test
+      - run: npm run balance
+      - run: npm run build

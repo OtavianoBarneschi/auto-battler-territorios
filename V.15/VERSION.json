@@ -1,0 +1,9 @@
+{
+  "version": "V.15",
+  "name": "Baralho e leitura de efeitos",
+  "base": "V.14",
+  "baseCommit": "a11813ad2e8fd10ea7c444a48b92eb5feac75f76",
+  "channel": "production",
+  "limitPerPlayer": 12,
+  "url": "https://ducksnrobots.pages.dev/"
+}
