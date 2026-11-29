@@ -1,0 +1,9 @@
+{
+  "version": "V.18",
+  "name": "Batalha em turnos alternados",
+  "base": "V.17",
+  "baseCommit": "2f8e3116b182d373d161f7e2d86dd9c311a3854b",
+  "channel": "production",
+  "limitPerPlayer": 12,
+  "url": "https://ducksnrobots.pages.dev/"
+}
