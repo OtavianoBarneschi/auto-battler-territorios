@@ -1,0 +1,26 @@
+#impact-layer { position: fixed; inset: 0; z-index: 6; pointer-events: none; overflow: clip; }
+#impact-layer > * { position: absolute; max-width: none; transform: translate(-50%, -50%); pointer-events: none; }
+.impact-vignette { aspect-ratio: 1.1; background: radial-gradient(ellipse, #101724ed 0 30%, #101724cc 48%, #10172400 72%); }
+.impact-card, .impact-upgrade { padding: 3px; border: 1px solid #fff0b0; border-radius: 7px; background: #ffcf5c; box-shadow: 3px 4px #1b1325, 0 5px 16px #04070bb0; }
+.impact-card .comic-art { width: 100%; aspect-ratio: 1.19; border-radius: 5px; }
+.impact-card .comic-art .corner-stat, .impact-upgrade .corner-stat { min-width: 18px; font-size: 1.15rem; padding: 2px; }
+.impact-bonus { position: relative; display: inline-flex; align-items: center; gap: 5px; margin: 3px 0; padding: 2px 4px; border-radius: 4px; color: #fff4da; background: #25202d; white-space: nowrap; font-size: .74rem; }
+.impact-bonus .powers { gap: 2px; }
+.impact-bonus .powers span { padding-inline: 2px; }
+.impact-counting { padding: 6px; border-radius: 6px; color: #fff0ce; background: #182536; text-align: center; border: 1px solid #6e654d; }
+.impact-settings { display: grid; gap: 7px; }
+.impact-settings label { display: flex; gap: 10px; align-items: center; min-height: 43px; cursor: pointer; }
+.impact-settings input { width: 19px; height: 19px; accent-color: var(--gold); }
+.impact-settings p { color: var(--muted); }
+.settings-button { display: grid; place-items: center; min-width: 39px; font-size: 1.05rem; }
+.shop-tools .action-note { margin: 0 0 0 auto; }
+@media (max-width: 590px) {
+  .topline nav .settings-button { min-width: 30px; padding-inline: 3px; font-size: .98rem; }
+  .impact-counting { font-size: .8rem; }
+  .shop-tools .action-note { flex-basis: 100%; margin: 0; }
+}
+@media (max-width: 355px) { .topline .brand .mark { display: none; } }
+@media (max-width: 355px) and (max-height: 740px) {
+  .shop .offers .tile-art { height: 54px; }
+  .shop .offer-detail { inset-block-start: 26px; }
+}

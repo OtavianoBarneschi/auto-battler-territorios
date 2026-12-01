@@ -1,0 +1,25 @@
+name: Validate Ducks N Robots V.21
+
+on:
+  push:
+    branches: [main, codex/v21-feedback-de-partida]
+    paths: ['V.21/**', 'V.19/assets/mapas/**', 'V.12/data/cards.json', 'V.12/assets/**', '.github/workflows/validate-v21.yml']
+  workflow_dispatch:
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    defaults:
+      run:
+        working-directory: V.21
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: node --check src/main.mjs
+      - run: node --check src/impacto.mjs
+      - run: npm test
+      - run: npm run balance
+      - run: npm run build

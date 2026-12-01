@@ -1,0 +1,10 @@
+{
+  "version": "V.21",
+  "name": "Feedback de partida",
+  "base": "V.20",
+  "baseCommit": "d8c525635f6669539a4ea7d13a0c119349d91ae2",
+  "channel": "production",
+  "limitPerPlayer": 12,
+  "mapCount": 15,
+  "url": "https://ducksnrobots.pages.dev/"
+}
